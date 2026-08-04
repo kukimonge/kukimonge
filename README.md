@@ -3,7 +3,7 @@
 # **Jose Mario Monge Guerrero**
 `Writer, Editor, Translator, QC Specialist`
 
-[Email](mailto:jose.mongeguerrero@icloud.com)   /   [LinkedIn](https://www.linkedin.com/in/kukimonge/)   /   [Codeberg](https://codeberg.org/kuki)
+[Email](mailto:jose.mongeguerrero@icloud.com)   /   [LinkedIn](https://linkedin.com/in/kukimonge/)   /   [Codeberg](https://codeberg.org/kuki)
 
 ## Profile
 Writing consultant, editor, translator, and QC specialist with over eight years of experience, specializing in technical writing, UX writing, medical writing, proofreading, and quality assurance.
